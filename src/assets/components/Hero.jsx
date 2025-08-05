@@ -36,7 +36,7 @@ const Hero = () => {
                 </aside>
             </section>
             <section className='w-1/2'>
-                <img src="../../images/image.png" alt="" />
+                <img src="/Linkedin-Hero/images/image.png" alt="" />
             </section>
         </div>
     )
